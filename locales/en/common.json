@@ -1,0 +1,184 @@
+{
+  "nav": {
+    "links": [
+      "What you get",
+      "Templates",
+      "Price"
+    ],
+    "cta": "Order a page",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "kicker": "Landing pages · Egypt and the Gulf",
+    "title": "A page for your business, written and live in 48 hours.",
+    "line": "Safhati builds one-page websites for small businesses that work in Arabic: a dentist in Nasr City, a home bakery in Jeddah, a driving instructor in Alexandria. You send the details on WhatsApp, we send back a live link in two days.",
+    "cta": "See what is included",
+    "secondary": "Templates",
+    "scroll": "Down",
+    "photoAlt": "A small shop owner looking at a phone behind a counter"
+  },
+  "lede": {
+    "title": "Built for the businesses that never get a website.",
+    "body": "A page from an agency costs three months and a deposit. A template you build yourself takes a weekend and looks like everyone else's. Safhati sits between: one page, your photos, your prices, your working hours, in Arabic first and English second, live in 48 hours for a fixed price.",
+    "meta": [
+      {
+        "label": "Delivery",
+        "value": "48 hours"
+      },
+      {
+        "label": "Price",
+        "value": "EGP 3,500"
+      },
+      {
+        "label": "Languages",
+        "value": "Arabic, English"
+      },
+      {
+        "label": "Pages built",
+        "value": "214"
+      }
+    ]
+  },
+  "rows": {
+    "eyebrow": "What you get",
+    "title": "Four things, one page",
+    "items": [
+      {
+        "n": "01",
+        "title": "Copy written, not filled in",
+        "body": "You send your services, prices and hours in a voice note if you like. We write the page text in proper Arabic and English, and you approve it before anything goes live.",
+        "photoAlt": "A shop counter with a notebook and a phone"
+      },
+      {
+        "n": "02",
+        "title": "Your photos, taken properly",
+        "body": "If you are in Cairo, Alexandria or Giza we come and photograph the place for an extra 900 pounds. If not, we clean up what you send and tell you which three shots to retake.",
+        "photoAlt": "A photographer shooting a small shop interior"
+      },
+      {
+        "n": "03",
+        "title": "Fast on a bad connection",
+        "body": "One page, compressed images, no heavy animation. It opens in under two seconds on a 3G phone, which is what most of your customers are using.",
+        "photoAlt": "A phone showing a fast-loading page"
+      },
+      {
+        "n": "04",
+        "title": "A link you can put everywhere",
+        "body": "Your own address, a WhatsApp button, a map, a call button and a booking form. You get a QR code for the counter and the Instagram bio.",
+        "photoAlt": "A QR code stand on a shop counter"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "48 h",
+        "label": "To a live page"
+      },
+      {
+        "value": "214",
+        "label": "Pages built"
+      },
+      {
+        "value": "3,500",
+        "label": "EGP, fixed"
+      },
+      {
+        "value": "2",
+        "label": "Languages"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Templates",
+    "title": "Six starting points, all in Arabic",
+    "items": [
+      {
+        "caption": "Clinic"
+      },
+      {
+        "caption": "Home bakery"
+      },
+      {
+        "caption": "Salon"
+      },
+      {
+        "caption": "Workshop"
+      }
+    ]
+  },
+  "quote": {
+    "text": "I had 400 followers and no page. Two days after I sent the voice note, the link was in my bio and the first booking came from it that week.",
+    "attribution": "Hanan Fathy",
+    "role": "Home bakery, Nasr City"
+  },
+  "cta": {
+    "eyebrow": "Order",
+    "title": "Send the details, get a link",
+    "body": "Send a voice note with your business name, what you sell, prices, hours and location. We reply with a template and a draft, and you pay half now and half when it is live.",
+    "bullets": [
+      "Fixed price, no surprises",
+      "Two rounds of edits",
+      "One year of hosting included"
+    ],
+    "note": "If you do not like the draft, you pay nothing."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Phone or email",
+    "message": "Business and city",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Dental clinic, Nasr City",
+    "submit": "Order a page",
+    "success": "Sent. We reply within a few hours with a template and a question list.",
+    "error": "Check the name and contact, then send again."
+  },
+  "footer": {
+    "blurb": "Safhati builds one-page websites for small businesses in Arabic and English, written and live in 48 hours for a fixed price.",
+    "columns": [
+      {
+        "title": "Pages",
+        "links": [
+          "Clinic",
+          "Bakery",
+          "Salon",
+          "Workshop"
+        ]
+      },
+      {
+        "title": "Service",
+        "links": [
+          "What is included",
+          "Photography",
+          "Hosting",
+          "Edits"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Order a page",
+          "WhatsApp",
+          "Instagram"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Safhati, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "SAFHATI — A page for your business, written and live in 48 hours.",
+    "description": ""
+  }
+}
