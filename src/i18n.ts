@@ -384,7 +384,7 @@ export function detectLang(): Lang {
   } catch {
     // storage unavailable, fall through
   }
-  return 'en'
+  return 'ar'
 }
 
 export function storeLang(lang: Lang) {
