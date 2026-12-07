@@ -593,8 +593,8 @@ button {
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(180deg, color-mix(in srgb, var(--bg) 55%, transparent) 0%, transparent 34%),
-    linear-gradient(0deg, var(--bg) 2%, color-mix(in srgb, var(--bg) 55%, transparent) 46%, transparent 78%);
+    linear-gradient(180deg, color-mix(in srgb, var(--bg) 78%, transparent) 0%, color-mix(in srgb, var(--bg) 18%, transparent) 26%, transparent 44%),
+    linear-gradient(0deg, var(--bg) 10%, color-mix(in srgb, var(--bg) 90%, transparent) 46%, color-mix(in srgb, var(--bg) 46%, transparent) 76%, transparent 92%);
 }
 
 .s1-hero-inner {
